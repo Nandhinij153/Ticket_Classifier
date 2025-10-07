@@ -1,0 +1,54 @@
+ticket_id,text,label
+1,"I forgot my password, how to reset it?",Password Reset
+2,"I can’t log in, as password is incorrect.",Password Reset
+3,How to see leave balance?,Leave Inquiry
+4,Need help with password recovery,Password Reset
+5,Unable to access account,Login Issue
+6,Where can I check my leave days?,Leave Inquiry
+7,Reset my login credentials,Password Reset
+8,My password isn’t working,Login Issue
+9,Can’t find leave balance info,Leave Inquiry
+10,I want to change my password,Password Reset
+11,I forgot my password and need help resetting it.,Password Reset
+12,Please send me a link to change my password.,Password Reset
+13,How do I reset my login credentials?,Password Reset
+14,"I can't remember my password, what should I do?",Password Reset
+15,Need assistance with password recovery.,Password Reset
+16,Reset password option isn’t working for me.,Password Reset
+17,I want to update my password for security reasons.,Password Reset
+18,"My password expired, how can I set a new one?",Password Reset
+19,I lost access due to a forgotten password.,Password Reset
+20,Help me reset my account password.,Password Reset
+21,I know my password but still can't log in.,Login Issue
+22,Login keeps failing even with correct credentials.,Login Issue
+23,I’m locked out of my account.,Login Issue
+24,Getting an error when trying to log in.,Login Issue
+25,My account access is blocked.,Login Issue
+26,Unable to log in after multiple attempts.,Login Issue
+27,Login page keeps refreshing without logging in.,Login Issue
+28,I’m stuck on the login screen.,Login Issue
+29,System says my account is inactive.,Login Issue
+30,I can’t access my dashboard after logging in.,Login Issue
+31,Where can I check my leave balance?,Leave Inquiry
+32,How many leave days do I have left?,Leave Inquiry
+33,I want to view my remaining vacation days.,Leave Inquiry
+34,Can you show me my leave history?,Leave Inquiry
+35,Leave balance info is missing from my profile.,Leave Inquiry
+36,How do I access my leave records?,Leave Inquiry
+37,Need help finding my paid time off balance.,Leave Inquiry
+38,Where is the leave summary section?,Leave Inquiry
+39,I’m unsure how many sick leaves I have.,Leave Inquiry
+40,Can I see my leave entitlement?,Leave Inquiry
+41,I’m entering the correct password but still can’t log in.,Login Issue
+42,Login page keeps showing an error.,Login Issue
+43,My account won’t let me sign in even after multiple tries.,Login Issue
+44,I forgot my password and can’t access my account.,Password Reset
+45,Please help me reset my login credentials.,Password Reset
+46,I’m locked out and need a password reset.,Password Reset
+47,I need help resetting my password—it’s not working anymore.,Password Reset
+48,Forgot my password and the reset link isn’t arriving.,Password Reset
+49,I’m entering the correct credentials but still can’t log in.,Login Issue
+50,The login screen keeps refreshing without signing me in.,Login Issue
+51,I’m stuck in a login loop—please assist.,Login Issue
+52,My account says invalid login even though it’s correct.,Login Issue
+53,I tried logging in from multiple devices but it fails every time.,Login Issue
